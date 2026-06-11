@@ -1,4 +1,4 @@
-module github.com/writdev-alt/apiservice-activitylogmq
+module github.com/writdev-alt/pkg-activitylogmq
 
 go 1.26.0
 

@@ -1,4 +1,4 @@
-# apiservice-activitylogmq
+# github.com/writdev-alt/pkg-activitylogmq
 
 Shared [Watermill](https://watermill.io/) broker factory for IlonaPay activity-log messages.
 
@@ -7,6 +7,8 @@ Supports **RabbitMQ**, **Google Cloud Pub/Sub**, and **Kafka** with a single con
 ## API
 
 ```go
+import activitylogmq "github.com/writdev-alt/pkg-activitylogmq"
+
 cfg := activitylogmq.LoadConfig()
 if cfg.Enabled() {
     pub, _ := activitylogmq.NewPublisher(cfg, logger)
